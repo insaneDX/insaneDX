@@ -1,16 +1,35 @@
-## Hi there 👋
+👋 Hi, I'm Sachin
 
-<!--
-**insaneDX/insaneDX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Engineer focused on building production-grade Machine Learning and Generative AI systems.
 
-Here are some ideas to get you started:
+🚀 What I Work On
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Large Language Models (LLMs) & RAG pipelines
+
+Transformer fine-tuning (DistilBERT, custom NLP tasks)
+
+Hybrid Recommendation Systems
+
+Deep Learning & Time-Series Forecasting
+
+MLOps & scalable deployment (FastAPI, Docker, AWS)
+
+🛠 Tech Stack
+
+Python | PyTorch | Scikit-learn | LangChain | HuggingFace | FastAPI | Docker | MLflow | AWS
+
+📌 Featured Projects
+
+Multimodal RAG Service (LLM-powered semantic QA)
+
+Hybrid Recommendation System with MLOps
+
+DistilBERT Sentiment & Intent Classifier
+
+Retail Forecasting with ML & DL
+
+LSTM Seq2Seq Chatbot
+
+🎯 Current Focus
+
+Building scalable AI systems that move from experimentation to production.
